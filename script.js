@@ -7,4 +7,8 @@ document.addEventListener("DOMContentLoaded", () => {
       setTimeout(() => document.body.classList.remove("navigating"), 400);
     });
   });
+
+  // hero1.jpg is stored in the repository root, not in an assets/ directory.
+  const galleryImage = document.querySelector('.gallery img[src="assets/hero1.jpg"]');
+  if (galleryImage) galleryImage.src = "hero1.jpg";
 });
